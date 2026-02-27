@@ -125,7 +125,7 @@ df['high_risk_flag'] = ((df['loan_income_ratio'] > 0.3) & (df['int_rate'] > 13))
 
 ## Dashboard Preview
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/Dashboard.png)
 
 ---
 
